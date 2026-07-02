@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10CDD5BED0D6CBABF06A5355 /* DesweetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C3526535414C4FA28FC1856 /* DesweetApp.swift */; };
+		33FF6550A1EBE5FC0EA78273 /* NotificationCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CED12DF5FADAC69393A6926 /* NotificationCopy.swift */; };
+		3EE4D63A2D1D5D9910203E16 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55F072BFB365508B97B9D66 /* RootView.swift */; };
+		48C61F9FC89C9355AB2E3610 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D57F48510976F142778487 /* HistoryView.swift */; };
+		4B5964425FB4308F5DFAC704 /* ConsumedLogSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19AFD1F12D6DC74F190C8F51 /* ConsumedLogSheet.swift */; };
+		711981B25AB1EA6207A19088 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EF75FCF5C4D00314E8A1B4B /* Models.swift */; };
+		7A5AE6F936F44B1573DB0B3E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D879A66AB981235B3F342EB9 /* SettingsView.swift */; };
+		7D903C741AF9F45D3952FCF6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7795C43141A0259574B81A42 /* Assets.xcassets */; };
+		80591F98354A50412B01D3EE /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89BB9B7BD4B5C5B7CB53C327 /* SharedStore.swift */; };
+		8628C76FC1E6B846E82135B7 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAD65D99A6DE92DF4BB9D53 /* NotificationManager.swift */; };
+		8717155043C1340485891922 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1B2AFB75202EA0577767B0 /* HomeView.swift */; };
+		95DDB8CD53D5E8D1BACBA0A2 /* DelayTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 821DAB4329BC18AF50AE2BD8 /* DelayTimerView.swift */; };
+		9C8A437024E54C9CC69442AB /* DomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA1F9FFA2DABCFE3975B588 /* DomainTests.swift */; };
+		C486F27B116F0F567176A185 /* DelayTimerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F684AFC56D1E60C7B91859E7 /* DelayTimerState.swift */; };
+		E3B572BD3823120D24B2E15B /* RiskWindowSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DEF7F82350595E13346F7A3 /* RiskWindowSettingsView.swift */; };
+		E946C5B612C4A3F20AECFE4D /* RiskScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F5DED27780F88DD7EAA26C /* RiskScore.swift */; };
+		EF6F8111195F0974CEDEE464 /* Streak.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7312270792F8F3DDD5A36475 /* Streak.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		24D713B5A17F0E56DE4EEC45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DEEA7C977C02CEE833635FD2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 35B6C0E4D35DF9F626F811E9;
+			remoteInfo = Desweet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		15939CD88F601902F7DEFB09 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		19AFD1F12D6DC74F190C8F51 /* ConsumedLogSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsumedLogSheet.swift; sourceTree = "<group>"; };
+		1C3526535414C4FA28FC1856 /* DesweetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesweetApp.swift; sourceTree = "<group>"; };
+		2A5F4EC83A347A7F8AC2F32E /* DesweetTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = DesweetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BAD65D99A6DE92DF4BB9D53 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		4A1B2AFB75202EA0577767B0 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		4EF75FCF5C4D00314E8A1B4B /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		68F5DED27780F88DD7EAA26C /* RiskScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskScore.swift; sourceTree = "<group>"; };
+		7312270792F8F3DDD5A36475 /* Streak.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Streak.swift; sourceTree = "<group>"; };
+		7795C43141A0259574B81A42 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		821DAB4329BC18AF50AE2BD8 /* DelayTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelayTimerView.swift; sourceTree = "<group>"; };
+		89BB9B7BD4B5C5B7CB53C327 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		9CED12DF5FADAC69393A6926 /* NotificationCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationCopy.swift; sourceTree = "<group>"; };
+		9DEF7F82350595E13346F7A3 /* RiskWindowSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskWindowSettingsView.swift; sourceTree = "<group>"; };
+		ACA1F9FFA2DABCFE3975B588 /* DomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainTests.swift; sourceTree = "<group>"; };
+		C0D57F48510976F142778487 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		C55F072BFB365508B97B9D66 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C7108890AD8119A8F9AE83A2 /* Desweet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Desweet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D879A66AB981235B3F342EB9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F684AFC56D1E60C7B91859E7 /* DelayTimerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelayTimerState.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1121510A0486A817C5B772C6 /* DesweetTests */ = {
+			isa = PBXGroup;
+			children = (
+				ACA1F9FFA2DABCFE3975B588 /* DomainTests.swift */,
+			);
+			path = DesweetTests;
+			sourceTree = "<group>";
+		};
+		2A61D430B3D4E7B4699AA296 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4EF75FCF5C4D00314E8A1B4B /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3BF0C278AADBF91A617F0E44 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				19AFD1F12D6DC74F190C8F51 /* ConsumedLogSheet.swift */,
+				821DAB4329BC18AF50AE2BD8 /* DelayTimerView.swift */,
+				C0D57F48510976F142778487 /* HistoryView.swift */,
+				4A1B2AFB75202EA0577767B0 /* HomeView.swift */,
+				9DEF7F82350595E13346F7A3 /* RiskWindowSettingsView.swift */,
+				C55F072BFB365508B97B9D66 /* RootView.swift */,
+				D879A66AB981235B3F342EB9 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		81B3319772CF287220E67086 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C7108890AD8119A8F9AE83A2 /* Desweet.app */,
+				2A5F4EC83A347A7F8AC2F32E /* DesweetTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA1972023FA43A29C9084FF6 /* Desweet */ = {
+			isa = PBXGroup;
+			children = (
+				7795C43141A0259574B81A42 /* Assets.xcassets */,
+				1C3526535414C4FA28FC1856 /* DesweetApp.swift */,
+				15939CD88F601902F7DEFB09 /* Info.plist */,
+				F6F5CD1866E83C5970C5D1B2 /* Domain */,
+				2A61D430B3D4E7B4699AA296 /* Models */,
+				E45051B0AABF1D5D0AF1C6BC /* Services */,
+				3BF0C278AADBF91A617F0E44 /* Views */,
+			);
+			path = Desweet;
+			sourceTree = "<group>";
+		};
+		D8D66F209C6549ED3E00181C = {
+			isa = PBXGroup;
+			children = (
+				AA1972023FA43A29C9084FF6 /* Desweet */,
+				1121510A0486A817C5B772C6 /* DesweetTests */,
+				81B3319772CF287220E67086 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E45051B0AABF1D5D0AF1C6BC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F684AFC56D1E60C7B91859E7 /* DelayTimerState.swift */,
+				9CED12DF5FADAC69393A6926 /* NotificationCopy.swift */,
+				2BAD65D99A6DE92DF4BB9D53 /* NotificationManager.swift */,
+				89BB9B7BD4B5C5B7CB53C327 /* SharedStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F6F5CD1866E83C5970C5D1B2 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				68F5DED27780F88DD7EAA26C /* RiskScore.swift */,
+				7312270792F8F3DDD5A36475 /* Streak.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		35B6C0E4D35DF9F626F811E9 /* Desweet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A5C99274F4E36643E446000 /* Build configuration list for PBXNativeTarget "Desweet" */;
+			buildPhases = (
+				46E35117FC1513362DBC463C /* Sources */,
+				7708E7A78C600EB8167430A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Desweet;
+			packageProductDependencies = (
+			);
+			productName = Desweet;
+			productReference = C7108890AD8119A8F9AE83A2 /* Desweet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		58A31E87031E8431920ACCFD /* DesweetTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5AEB4A28175774A1F2FC383 /* Build configuration list for PBXNativeTarget "DesweetTests" */;
+			buildPhases = (
+				42FA86D6CCB4D0C557427C48 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BCAD732F55FCA9CBECF835FD /* PBXTargetDependency */,
+			);
+			name = DesweetTests;
+			packageProductDependencies = (
+			);
+			productName = DesweetTests;
+			productReference = 2A5F4EC83A347A7F8AC2F32E /* DesweetTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DEEA7C977C02CEE833635FD2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					35B6C0E4D35DF9F626F811E9 = {
+						ProvisioningStyle = Automatic;
+					};
+					58A31E87031E8431920ACCFD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B81EA3FED45E7E49F3E6FEAF /* Build configuration list for PBXProject "Desweet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D8D66F209C6549ED3E00181C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81B3319772CF287220E67086 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				35B6C0E4D35DF9F626F811E9 /* Desweet */,
+				58A31E87031E8431920ACCFD /* DesweetTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7708E7A78C600EB8167430A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D903C741AF9F45D3952FCF6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		42FA86D6CCB4D0C557427C48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C8A437024E54C9CC69442AB /* DomainTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46E35117FC1513362DBC463C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B5964425FB4308F5DFAC704 /* ConsumedLogSheet.swift in Sources */,
+				C486F27B116F0F567176A185 /* DelayTimerState.swift in Sources */,
+				95DDB8CD53D5E8D1BACBA0A2 /* DelayTimerView.swift in Sources */,
+				10CDD5BED0D6CBABF06A5355 /* DesweetApp.swift in Sources */,
+				48C61F9FC89C9355AB2E3610 /* HistoryView.swift in Sources */,
+				8717155043C1340485891922 /* HomeView.swift in Sources */,
+				711981B25AB1EA6207A19088 /* Models.swift in Sources */,
+				33FF6550A1EBE5FC0EA78273 /* NotificationCopy.swift in Sources */,
+				8628C76FC1E6B846E82135B7 /* NotificationManager.swift in Sources */,
+				E946C5B612C4A3F20AECFE4D /* RiskScore.swift in Sources */,
+				E3B572BD3823120D24B2E15B /* RiskWindowSettingsView.swift in Sources */,
+				3EE4D63A2D1D5D9910203E16 /* RootView.swift in Sources */,
+				7A5AE6F936F44B1573DB0B3E /* SettingsView.swift in Sources */,
+				80591F98354A50412B01D3EE /* SharedStore.swift in Sources */,
+				EF6F8111195F0974CEDEE464 /* Streak.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BCAD732F55FCA9CBECF835FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 35B6C0E4D35DF9F626F811E9 /* Desweet */;
+			targetProxy = 24D713B5A17F0E56DE4EEC45 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		165456CB97FA6D257CA30973 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heejoo.DesweetTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Desweet.app/Desweet";
+			};
+			name = Release;
+		};
+		29A744EBC13E4EDF8A390B51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		3DBC24EA9044B4CDE557E7B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = NRKPNT95KJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Desweet/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heejoo.desweet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8191069D2438E5741FC9C922 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = NRKPNT95KJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Desweet/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heejoo.desweet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9CD6561571815FFDEC336CEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		D219A588EC363A0E4507009A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heejoo.DesweetTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Desweet.app/Desweet";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A5C99274F4E36643E446000 /* Build configuration list for PBXNativeTarget "Desweet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DBC24EA9044B4CDE557E7B4 /* Debug */,
+				8191069D2438E5741FC9C922 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B81EA3FED45E7E49F3E6FEAF /* Build configuration list for PBXProject "Desweet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CD6561571815FFDEC336CEC /* Debug */,
+				29A744EBC13E4EDF8A390B51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5AEB4A28175774A1F2FC383 /* Build configuration list for PBXNativeTarget "DesweetTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D219A588EC363A0E4507009A /* Debug */,
+				165456CB97FA6D257CA30973 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DEEA7C977C02CEE833635FD2 /* Project object */;
+}
