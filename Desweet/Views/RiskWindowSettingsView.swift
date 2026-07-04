@@ -26,6 +26,14 @@ struct RiskWindowSettingsView: View {
                     HStack {
                         Text(String(format: "%02d:%02d", rule.hour, rule.minute))
                             .font(.body.monospacedDigit())
+                        if rule.isAdaptive {
+                            Text("자동")
+                                .font(.caption2.bold())
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 2)
+                                .background(.tint.opacity(0.15), in: Capsule())
+                                .foregroundStyle(.tint)
+                        }
                         Spacer()
                         Toggle("", isOn: Binding(
                             get: { rule.enabled },
@@ -34,12 +42,7 @@ struct RiskWindowSettingsView: View {
                         .labelsHidden()
                     }
                 }
-                .onDelete { indexSet in
-                    for index in indexSet {
-                        context.delete(rules[index])
-                    }
-                    saveAndReschedule()
-                }
+                .onDelete(perform: delete)
 
                 Button {
                     showAddRule = true
@@ -47,11 +50,12 @@ struct RiskWindowSettingsView: View {
                     Label("시간대 추가", systemImage: "plus")
                 }
             } footer: {
-                Text("지정한 시간대에 개입 알림이 옵니다. 기본값은 관찰 데이터 기반 10:00 / 15:00 / 21:00입니다.")
+                Text("지정한 시간대에 개입 알림이 옵니다. \"자동\" 시간대는 최근 당김 기록 3건의 시간을 따라 조정되며, 왼쪽으로 밀거나 편집을 눌러 지울 수 있습니다. 지운 자동 시간대는 다시 생기지 않습니다.")
             }
         }
         .navigationTitle("리스크 윈도우")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar { EditButton() }
         .sheet(isPresented: $showAddRule) { addRuleSheet }
     }
 
@@ -82,6 +86,18 @@ struct RiskWindowSettingsView: View {
             }
         }
         .presentationDetents([.medium])
+    }
+
+    private func delete(at indexSet: IndexSet) {
+        for index in indexSet {
+            let rule = rules[index]
+            // 지운 자동 시간대는 기억해 두고 다시 자동 추가하지 않는다
+            if rule.isAdaptive {
+                DismissedWindows.dismiss(hour: rule.hour)
+            }
+            context.delete(rule)
+        }
+        saveAndReschedule()
     }
 
     private func saveAndReschedule() {

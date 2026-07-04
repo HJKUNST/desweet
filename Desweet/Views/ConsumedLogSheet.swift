@@ -37,7 +37,7 @@ struct ConsumedLogSheet: View {
                     TextField("상황 메모", text: $note)
                 }
             }
-            .navigationTitle("섭취 기록")
+            .navigationTitle("먹은 기록")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -63,6 +63,7 @@ struct ConsumedLogSheet: View {
         )
         context.insert(event)
         try? context.save()
+        SharedStore.cravingLogDidChange()
         dismiss()
     }
 }

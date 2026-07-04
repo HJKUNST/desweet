@@ -37,9 +37,9 @@ enum Outcome: String, Codable {
 
     var label: String {
         switch self {
-        case .resisted: return "저항"
-        case .delayedThenResisted: return "지연 후 저항"
-        case .consumed: return "섭취"
+        case .resisted: return "참았어요"
+        case .delayedThenResisted: return "미루고 참았어요"
+        case .consumed: return "먹었어요"
         }
     }
 

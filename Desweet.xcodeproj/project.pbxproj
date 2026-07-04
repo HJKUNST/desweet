@@ -21,6 +21,7 @@
 		95DDB8CD53D5E8D1BACBA0A2 /* DelayTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 821DAB4329BC18AF50AE2BD8 /* DelayTimerView.swift */; };
 		9C8A437024E54C9CC69442AB /* DomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA1F9FFA2DABCFE3975B588 /* DomainTests.swift */; };
 		C486F27B116F0F567176A185 /* DelayTimerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F684AFC56D1E60C7B91859E7 /* DelayTimerState.swift */; };
+		CF8B5399FE9CC29572F2E03C /* AdaptiveWindows.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE2CF05156E5C29B80D2EF49 /* AdaptiveWindows.swift */; };
 		E3B572BD3823120D24B2E15B /* RiskWindowSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DEF7F82350595E13346F7A3 /* RiskWindowSettingsView.swift */; };
 		E946C5B612C4A3F20AECFE4D /* RiskScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F5DED27780F88DD7EAA26C /* RiskScore.swift */; };
 		EF6F8111195F0974CEDEE464 /* Streak.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7312270792F8F3DDD5A36475 /* Streak.swift */; };
@@ -56,6 +57,7 @@
 		C55F072BFB365508B97B9D66 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		C7108890AD8119A8F9AE83A2 /* Desweet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Desweet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D879A66AB981235B3F342EB9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		DE2CF05156E5C29B80D2EF49 /* AdaptiveWindows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveWindows.swift; sourceTree = "<group>"; };
 		F684AFC56D1E60C7B91859E7 /* DelayTimerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelayTimerState.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -136,6 +138,7 @@
 		F6F5CD1866E83C5970C5D1B2 /* Domain */ = {
 			isa = PBXGroup;
 			children = (
+				DE2CF05156E5C29B80D2EF49 /* AdaptiveWindows.swift */,
 				68F5DED27780F88DD7EAA26C /* RiskScore.swift */,
 				7312270792F8F3DDD5A36475 /* Streak.swift */,
 			);
@@ -243,6 +246,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CF8B5399FE9CC29572F2E03C /* AdaptiveWindows.swift in Sources */,
 				4B5964425FB4308F5DFAC704 /* ConsumedLogSheet.swift in Sources */,
 				C486F27B116F0F567176A185 /* DelayTimerState.swift in Sources */,
 				95DDB8CD53D5E8D1BACBA0A2 /* DelayTimerView.swift in Sources */,

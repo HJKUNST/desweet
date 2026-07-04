@@ -117,6 +117,38 @@ final class RiskScoreTests: XCTestCase {
     }
 }
 
+final class AdaptiveWindowTests: XCTestCase {
+    let calendar = Calendar.current
+
+    private func log(hour: Int, daysAgo: Int) -> Date {
+        let day = calendar.date(byAdding: .day, value: -daysAgo, to: calendar.startOfDay(for: .now))!
+        return calendar.date(byAdding: .hour, value: hour, to: day)!
+    }
+
+    func testTakesHoursOfThreeMostRecentLogs() {
+        let logs = [
+            log(hour: 9, daysAgo: 3), // 4번째로 최근 — 제외
+            log(hour: 21, daysAgo: 2),
+            log(hour: 15, daysAgo: 1),
+            log(hour: 11, daysAgo: 0),
+        ]
+        XCTAssertEqual(AdaptiveWindowCalculator.hours(from: logs), [11, 15, 21])
+    }
+
+    func testDeduplicatesSameHour() {
+        let logs = [
+            log(hour: 15, daysAgo: 2),
+            log(hour: 15, daysAgo: 1),
+            log(hour: 21, daysAgo: 0),
+        ]
+        XCTAssertEqual(AdaptiveWindowCalculator.hours(from: logs), [15, 21])
+    }
+
+    func testEmptyLogsGiveNoWindows() {
+        XCTAssertEqual(AdaptiveWindowCalculator.hours(from: []), [])
+    }
+}
+
 final class StreakTests: XCTestCase {
     let calendar = Calendar.current
 

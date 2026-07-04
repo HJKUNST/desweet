@@ -71,7 +71,7 @@ struct DelayTimerView: View {
             .frame(maxWidth: .infinity)
             .background(.quaternary.opacity(0.5), in: RoundedRectangle(cornerRadius: 20))
 
-            Text("갈망의 정점은 몇 분 안에 지나갑니다")
+            Text("당기는 마음은 몇 분 안에 가라앉아요")
                 .font(.footnote)
                 .foregroundStyle(.tertiary)
         }
@@ -91,6 +91,7 @@ struct DelayTimerView: View {
                 context.insert(CravingEvent(category: timerState.category,
                                             outcome: .delayedThenResisted))
                 try? context.save()
+                SharedStore.cravingLogDidChange()
                 timerState.finish()
                 dismiss()
             } label: {

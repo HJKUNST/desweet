@@ -12,6 +12,9 @@ final class NotificationManager: NSObject, ObservableObject {
     static let actionCraving = "ACTION_CRAVING" // 당김 → 갈망 로그 + 딜레이 타이머 시작
     static let actionAte = "ACTION_ATE"         // 먹었음 → 섭취 로그 화면 딥링크
 
+    /// "지금 괜찮음" 자동 로그 식별 마커 — 실제 당김이 아니므로 자동 시간대 계산에서 제외된다.
+    static let okActionNote = "알림 액션에서 기록"
+
     @Published var authorizationStatus: UNAuthorizationStatus = .notDetermined
     /// 알림 액션 "먹었음"으로 진입 시 섭취 로그 화면을 띄우기 위한 플래그
     @Published var pendingConsumedLog = false
@@ -116,7 +119,7 @@ extension NotificationManager: UNUserNotificationCenterDelegate {
                 // 앱 실행 없이 저항 성공 자동 로그 (카테고리 미분류)
                 let context = SharedStore.container.mainContext
                 context.insert(CravingEvent(category: nil, outcome: .resisted,
-                                            note: "알림 액션에서 기록"))
+                                            note: Self.okActionNote))
                 try? context.save()
             case Self.actionCraving:
                 // 갈망 발생 로그 없이 타이머만 시작 — 결과는 타이머 종료 시 기록

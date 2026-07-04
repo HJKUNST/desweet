@@ -42,7 +42,7 @@ struct HomeView: View {
     private var statusCard: some View {
         HStack {
             VStack(alignment: .leading, spacing: 4) {
-                Text("오늘 저항")
+                Text("오늘 참은 횟수")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 Text("\(todayResistCount)회")
@@ -92,6 +92,8 @@ struct HomeView: View {
                     .padding(.vertical, 20)
                 }
                 .buttonStyle(.bordered)
+                // 다른 카드(cornerRadius 12~16)와 톤을 맞춘다 — 기본 보더 셰이프는 과하게 둥글다
+                .buttonBorderShape(.roundedRectangle(radius: 12))
             }
         }
     }
@@ -110,7 +112,7 @@ struct HomeView: View {
                 log(category: category, outcome: .resisted)
                 selectedCategory = nil
             } label: {
-                Label("저항했어요", systemImage: "checkmark.shield")
+                Label("참았어요", systemImage: "checkmark.shield")
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 12)
             }
@@ -144,5 +146,6 @@ struct HomeView: View {
     private func log(category: CravingCategory?, outcome: Outcome) {
         context.insert(CravingEvent(category: category, outcome: outcome))
         try? context.save()
+        SharedStore.cravingLogDidChange()
     }
 }

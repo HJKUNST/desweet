@@ -17,6 +17,7 @@ struct DesweetApp: App {
                 .environmentObject(timerState)
                 .task {
                     SharedStore.seedDefaultRulesIfNeeded()
+                    SharedStore.syncAdaptiveRules()
                     await rescheduleNotifications()
                 }
         }

@@ -20,14 +20,14 @@ struct HistoryView: View {
                 Section {
                     HStack {
                         statBox(title: "기록 스트릭", value: "\(streak)일")
-                        statBox(title: "저항 성공률",
+                        statBox(title: "참기 성공률",
                                 value: resistanceRate.map { "\(Int($0 * 100))%" } ?? "—")
                     }
                     .listRowInsets(EdgeInsets())
                     .listRowBackground(Color.clear)
                 }
 
-                Section("갈망 기록") {
+                Section("당김 기록") {
                     if events.isEmpty {
                         Text("아직 기록이 없습니다")
                             .foregroundStyle(.secondary)
@@ -40,6 +40,7 @@ struct HistoryView: View {
                             context.delete(events[index])
                         }
                         try? context.save()
+                        SharedStore.cravingLogDidChange()
                     }
                 }
             }
