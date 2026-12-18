@@ -1,5 +1,21 @@
 # Desweet
 
+An iOS habit app for sugar cravings. When I wanted something sweet after lunch, I rarely felt like filling out a food diary, so Desweet logs the craving and starts a ten-minute timer in two taps.
+
+![Desweet home screen: today's resisted cravings and streak, and six craving types to log with one tap.](https://lkkunst1.xyz/works/more/desweet.webp)
+
+- Estimates when a craving is likely from the time of day and the last meal, and sends a reminder in that window
+- Six craving types on the first screen; a second tap starts the timer and suggests something else to do
+- SwiftUI and SwiftData, iOS 17+; the log stays on the device
+
+Build: `xcodegen generate`, then open `Desweet.xcodeproj` (details below).
+
+Case study: [lkkunst1.xyz/works/more/desweet](https://lkkunst1.xyz/works/more/desweet)
+
+---
+
+## 한국어
+
 당 갈망(craving)의 리스크 윈도우를 예측하고, 섭취 결정 이전에 개입하는 개인용 습관 앱.
 기획서: `당중독-탈출-앱-기획서.md.docx` (M1 MVP 범위 구현 — F1/F2/F3, iOS)
 
